@@ -1,4 +1,10 @@
 # News / Release Notes
+
+## 1.3.1
+
+_23-Oct-2026_
+- Rebuild image with latest Node.js 24.x patch release.
+
 ## 1.3.0
 
 *2026-Aug-27*
