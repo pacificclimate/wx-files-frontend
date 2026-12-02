@@ -1,5 +1,10 @@
 # News / Release Notes
 
+## 1.3.2
+
+_02-Dec-2026_
+- [Bundle Bootstrap CSS, un-inline webpack runtime for strict CSP](https://github.com/pacificclimate/wx-files-frontend/pull/77)
+
 ## 1.3.1
 
 _23-Oct-2026_
